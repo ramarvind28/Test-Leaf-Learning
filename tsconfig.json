@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                        // Reasonable modern target
+    "module": "CommonJS",                      // Required for ts-node (unless you prefer ESM)
+    "esModuleInterop": true,                   // Required for `import ... from` to work with CommonJS
+    "moduleResolution": "node",                // Use Node.js-style module resolution
+    "resolveJsonModule": true,                 // Allow importing .json files
+    "forceConsistentCasingInFileNames": true,  // Helps across OSes
+    "strict": false,                           // Change to true if you want strict typing
+    "skipLibCheck": true                       // Improves performance slightly
+  },
+  "ts-node": {
+    "transpileOnly": true,                     // Speeds up `ts-node` execution
+    "files": true                              // Required when using global types or ambient types
+  }
+}

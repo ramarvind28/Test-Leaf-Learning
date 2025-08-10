@@ -1,0 +1,16 @@
+[{
+
+
+    "TestID":"Tc001",
+    "username":"dilip@testleaf.com",
+    "password":"Leaf@123"
+},
+
+
+{
+    "TestID":"Tc002",
+    "username":"vidyar@testleaf.com",
+    "password":"Sales@123"
+
+
+}]
